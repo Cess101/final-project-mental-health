@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Project Healthy Minds</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="index.html">Healthy Minds</a>
+            <nav>
+                <ul class="nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container contact-main">
+        <h1>Get Involved / Contact</h1>
+        <p>Want to volunteer, request a workshop, or suggest a collaboration? Send us a message and someone from the
+            team will respond.</p>
+
+        <section class="contact-grid">
+            <form id="contactForm" action="#" method="post" class="contact-form" onsubmit="handleSubmit(event)">
+                <label for="name">Full name</label>
+                <input id="name" name="name" required />
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+
+                <label for="role">I am a</label>
+                <select id="role" name="role">
+                    <option>Student</option>
+                    <option>Teacher / Staff</option>
+                    <option>Health professional</option>
+                    <option>Volunteer</option>
+                </select>
+
+                <label for="message">Message / How you'd like to help</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button class="btn" type="submit">Send message</button>
+            </form>
+
+            <aside class="contact-side">
+                <h3>Quick resources</h3>
+                <ul>
+                    <li>Peer-support clubs — sign up to start one at your campus.</li>
+                    <li>Request a workshop — we bring counsellors and trainers.</li>
+                    <li>Confidential referrals — we can connect you to a counsellor.</li>
+                </ul>
+
+                <h4>Volunteer roles</h4>
+                <ul>
+                    <li>Peer educator</li>
+                    <li>Event organizer</li>
+                    <li>Content creator</li>
+                    <li>Data & monitoring assistant</li>
+                </ul>
+
+                <h5>Our Five(5) C's</h5>
+                <ul>
+                    <li>Connection</li>
+                    <li>Coping</li>
+                    <li>Calmness</li>
+                    <li>Care</li>
+                    <li>Compassion</li>
+
+                    <h5>Incorporating these components into your daily routine can create an optimal plan for stress
+                        management, enhance relationships, and faster personal growth</h5>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Project Healthy Minds</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            // simple client-side confirmation (replace with server endpoint)
+            alert('Thanks — your message was recorded locally. Hook this form to a server to receive submissions.');
+            document.getElementById('contactForm').reset();
+        }
+    </script>
+</body>
+
+</html>
